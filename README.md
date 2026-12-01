@@ -42,23 +42,11 @@
 | verify_structure.py | シート構造変更の前後で集計位置・数式範囲・グラフ参照の変化を照合する（spreadsheet_edit_verification） | シート, 構造変更, 照合, 数式範囲, グラフ | [skills](https://github.com/Charee-Villapong/skills) | 利用可 |
 | login_attempts.py | ログイン試行の失敗回数を状態ファイルで数え、経路ごとの上限到達で別経路への切替・停止を判定する（browser_login_fallback） | ログイン, 試行回数, 状態, フォールバック | [skills](https://github.com/Charee-Villapong/skills) | 利用可 |
 | record_row.py | 思考記録（CBT）の保存行の書式（13列の揃い・気分値の範囲）を検証する（cbt_thought_record） | 思考記録, CBT, 行書式, 検証 | [skills](https://github.com/Charee-Villapong/skills) | 利用可 |
-| carousel_check.py | カルーセルの枚数（6〜10枚）・文字数・役割の並びを検査する（ig-carousel） | カルーセル, 枚数, 文字数 | [skills](https://github.com/Charee-Villapong/skills) | 利用可 |
-| comment_check.py | コメント文の文数（1〜3）・禁止パターン・絵文字条件を検査する（ig-comment） | コメント, 禁止パターン, 文数 | [skills](https://github.com/Charee-Villapong/skills) | 利用可 |
-| follow_up_guard.py | DMフォローアップの回数を状態で数え、上限到達・期日前・禁止文を遮断する（ig-dm） | フォローアップ, 上限, DM | [skills](https://github.com/Charee-Villapong/skills) | 利用可 |
-| onscreen_check.py | リールの画面テキストの安全領域と語数を検査する（ig-reel） | リール, 安全領域, 語数 | [skills](https://github.com/Charee-Villapong/skills) | 利用可 |
-| hook_gate.py | フック評価スコアが下限未満なら台本作成を止めるゲート（ig-reel） | フック, スコア, ゲート | [skills](https://github.com/Charee-Villapong/skills) | 利用可 |
-| story_check.py | ストーリーの枠数・安全領域・質問枠の配置を検査する（ig-story） | ストーリー, 安全領域, 質問配置 | [skills](https://github.com/Charee-Villapong/skills) | 利用可 |
-| outlier_signal.py | 外れ値の倍率（中央値比）でシグナル判定する（ig-viral） | 外れ値, 倍率, シグナル | [skills](https://github.com/Charee-Villapong/skills) | 利用可 |
-| audit_metrics.py | 監査指標を計算し、標本不足のときは順位・傾向を出さない（ig-audit） | 監査, 指標, 順位付け | [skills](https://github.com/Charee-Villapong/skills) | 利用可 |
-| plan_check.py | 週間投稿計画の構成（曜日ごとの型の並び）を検査する（ig-plan） | 投稿計画, 構成検査 | [skills](https://github.com/Charee-Villapong/skills) | 利用可 |
-| profile_check.py | プロフィール項目の文字数と個数を検査する（ig-profile） | プロフィール, 文字数, 個数 | [skills](https://github.com/Charee-Villapong/skills) | 利用可 |
 | send_gate.py | 送信前に承認記録と体裁チェック2回分の完了を必須化するゲート（job_hunting_workflow） | 送信前, 承認, 体裁チェック, ゲート | [skills](https://github.com/Charee-Villapong/skills) | 利用可 |
 | width_check.py | 列幅の計算式と日付書式を検査する（spreadsheet_cutoff_prevention） | 列幅, 日付書式, シート | [skills](https://github.com/Charee-Villapong/skills) | 利用可 |
 | deck_check.py | pptx全スライドのキッカー／タイトルを一覧し、タイトルなし・重複をflag表示。--diffで版同士の変更スライドを特定する（document_production_basics） | タイトル, スライド, pptx, 資料, 差分 | [skills](https://github.com/Charee-Villapong/skills) | 利用可 |
 | overlap_judgement.py | 文章の癖の重なりを既存チェック出力から判定する（natural-japanese-writing/scripts） | 癖, 重なり, 文章 | [skills](https://github.com/Charee-Villapong/skills) | 利用可 |
 | slop_check.py | 記号と語彙の癖を機械検出する（stop-ai-slop-jp/scripts） | AIっぽさ, 記号, 語彙, 検出 | [skills](https://github.com/Charee-Villapong/skills) | 利用可 |
-| extract_check.py | 抽出件数の合計から素材の薄さを判定する（ig-repurpose） | 抽出, 素材, 薄さ | [skills](https://github.com/Charee-Villapong/skills) | 利用可 |
-| triage_check.py | コメント振り分け結果の形（1コメント1区分・提示件数と実数の一致・区分の固定順・SUPPORT返信8語以内・NOISE返信1行以内）を検査する（ig-reply） | 振り分け, 区分, 件数, 順序 | [skills](https://github.com/Charee-Villapong/skills) | 利用可 |
 | failure_report.py | 失敗報告の型（タスク名＋再開条件の必須・期日表現の禁止）を検証し、台帳登録の有無を照合する（ai-organization/tools） | 失敗報告, 型検証, 台帳, 先送り防止 | ai-organization | 利用可 |
 | qa_loop_counter.py | QAループの停止条件（同一原因3回／前進なし2周）を数える（ai-organization/tools） | QA, ループ, 停止条件 | ai-organization | 利用可 |
 | cost_gate.py | 企画の費用を判定し、0円以外を却下・ストックへ回す費用ゲート（ai-organization/tools） | 費用, ゲート, 0円, 企画 | ai-organization | 利用可 |
