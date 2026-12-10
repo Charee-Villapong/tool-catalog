@@ -51,6 +51,7 @@
 | qa_loop_counter.py | QAループの停止条件（同一原因3回／前進なし2周）を数える（ai-organization/tools） | QA, ループ, 停止条件 | ai-organization | 利用可 |
 | cost_gate.py | 企画の費用を判定し、0円以外を却下・ストックへ回す費用ゲート（ai-organization/tools） | 費用, ゲート, 0円, 企画 | ai-organization | 利用可 |
 | comment_classifier.py | 本人の判断コメントを OK／NG／FB の符号に分類する（ai-organization/tools） | コメント, 符号分類, 判断 | ai-organization | 利用可 |
+| menu_gate.py | トレーニングメニューの禁止ルール（禁止種目・器具×実施形態の組み合わせ・部位種目数・ローテーション）を種目マスタの属性で検査し、違反時は理由と代替候補を出すゲート。menu-apply が検査→シート書き込み→アプリ用ペイロード生成の単一書き込み経路（gym_card内蔵） | メニュー, 禁止ルール, 検査, ゲート, 代替候補 | gym_card | 利用可 |
 ## 管理用
 
 | 名前 | 役割 | リポジトリ |
