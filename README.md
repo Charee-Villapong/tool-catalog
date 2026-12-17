@@ -16,6 +16,7 @@
 | win_ops | Macの窓・メニュー操作CLI（窓一覧・窓撮影・AXスナップショット取得と項目press・窓閉じ）。GUIエージェントキュー経由で実行し結果をJSONで返す。送信系の gui_flow とは分離（mac-connection内 tools/win_ops） | Mac, 窓, メニュー, AX, スクリーンショット, 画面操作 | [mac-connection](https://github.com/Charee-Villapong/mac-connection) | 利用可 |
 | cron-watchdog | 定期実行（cron）の稼働見守り。最終成功時刻を台帳化し、期限超過を検出する | cron, 見守り, 死活監視, 台帳 | [cron-watchdog](https://github.com/Charee-Villapong/cron-watchdog) | シャドー運用中 |
 | pre-push-scan | GitHub push前の検閲スクリプト（個人情報・接続情報・認証情報の混入チェック）。現在は mac-connection/scripts と job-candidate-list/scripts に同等品が別々に存在する | 検閲, push前, 個人情報, スキャン | mac-connection / job-candidate-list の各 scripts | 要共通化（重複あり） |
+| short-layout-check | Rest Noteショートの円中心と数字・画面文字のインク中心を実測し、±2px超過と画面テキストの句読点混入を検出する | ショート, 動画, 円中心, インク中心, bbox, 句読点, 検証 | yoga-nidra-channel/tools/short-layout-check | 利用可 |
 
 ## 専用プロジェクト（部品は流用できる場合あり）
 
@@ -47,6 +48,7 @@
 | deck_check.py | pptx全スライドのキッカー／タイトルを一覧し、タイトルなし・重複をflag表示。--diffで版同士の変更スライドを特定する（document_production_basics） | タイトル, スライド, pptx, 資料, 差分 | [skills](https://github.com/Charee-Villapong/skills) | 利用可 |
 | overlap_judgement.py | 文章の癖の重なりを既存チェック出力から判定する（natural-japanese-writing/scripts） | 癖, 重なり, 文章 | [skills](https://github.com/Charee-Villapong/skills) | 利用可 |
 | slop_check.py | 記号と語彙の癖を機械検出する（stop-ai-slop-jp/scripts） | AIっぽさ, 記号, 語彙, 検出 | [skills](https://github.com/Charee-Villapong/skills) | 利用可 |
+| effect_checker.py | 定期実行の効果検証（走ったか、ではなく効いたか）。期待する副作用の宣言と実態を読み取り照合し4分類、詰まり票を集約（ai-organization/tools） | 効果検証, 定期実行, 部分失敗, シャドー運用 | ai-organization | 利用可 |
 | failure_report.py | 失敗報告の型（タスク名＋再開条件の必須・期日表現の禁止）を検証し、台帳登録の有無を照合する（ai-organization/tools） | 失敗報告, 型検証, 台帳, 先送り防止 | ai-organization | 利用可 |
 | qa_loop_counter.py | QAループの停止条件（同一原因3回／前進なし2周）を数える（ai-organization/tools） | QA, ループ, 停止条件 | ai-organization | 利用可 |
 | cost_gate.py | 企画の費用を判定し、0円以外を却下・ストックへ回す費用ゲート（ai-organization/tools） | 費用, ゲート, 0円, 企画 | ai-organization | 利用可 |
