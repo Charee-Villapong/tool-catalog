@@ -9,6 +9,7 @@
 | ツール名 | 何ができる | 検索キーワード | リポジトリ | 状態 |
 |---|---|---|---|---|
 | sheet-writer | Google Sheetsへの書き込みで見切れ防止書式（列幅・折り返し・行高）を機械的に担保する書き込みtool＋違反検出の検査役 | シート, スプレッドシート, 書き込み, 書式, 見切れ | [sheet-writer](https://github.com/Charee-Villapong/sheet-writer) | 利用可 |
+| sheet_journal.py | Sheets行追加の冪等ジャーナル。途中失敗後の再実行で同じ行が二重に入る事故をジャーナル＋識別キー＋シート実態照合で防ぎ、書式未完了分は書式段階から再開する | シート, スプレッドシート, 書き込み, 冪等, ジャーナル, 重複防止 | [ai-organization](https://github.com/Charee-Villapong/ai-organization) | 利用可 |
 | bookkeep | 応募候補リストの後処理（応募済み記録＋行グレー化／終了記録）を1コマンド化し読み戻し検証まで行う | 候補リスト, 応募, グレー, 後処理, シート | [job-candidate-list](https://github.com/Charee-Villapong/job-candidate-list) | 利用可 |
 | reconcile_tabs | 応募候補リストの選考結果タブ・応募済み企業一覧タブ・候補リスト本体を読み取り専用で照合し、4種の差分を同期下書き（対象行・変更前・変更後）として提示する | 候補リスト, 応募, 照合, 差分, 同期, 下書き, シート | [job-candidate-list](https://github.com/Charee-Villapong/job-candidate-list) | 利用可 |
 | inventory-harness | 棚卸し・リファクタリング点検の管理（観点×対象マトリクス、未消化が残ると完了にできない） | 棚卸し, リファクタリング, 点検, マトリクス | [inventory-harness](https://github.com/Charee-Villapong/inventory-harness) | 利用可 |
