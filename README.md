@@ -19,6 +19,7 @@
 | pre-push-scan | GitHub push前の検閲スクリプト（個人情報・接続情報・認証情報の混入チェック）。現在は mac-connection/scripts と job-candidate-list/scripts に同等品が別々に存在する | 検閲, push前, 個人情報, スキャン | mac-connection / job-candidate-list の各 scripts | 要共通化（重複あり） |
 | short-layout-check | Rest Noteショートの円中心と数字・画面文字のインク中心を実測し、±2px超過と画面テキストの句読点混入を検出する | ショート, 動画, 円中心, インク中心, bbox, 句読点, 検証 | yoga-nidra-channel/tools/short-layout-check | 利用可 |
 | loop-seam | 承認済みサンプルを長尺へ伸ばすループ候補（位置＋クロスフェード）を波形・スペクトル・フレーム差分で上位提示し試聴クリップ生成、完成物の全継ぎ目監査（超過箇所のみクリップ付き旗立て）、耳選択記録（候補ID＋SHA-256）なしに承認版扱いしないゲート | ループ, 継ぎ目, クロスフェード, 長尺, 監査, 動画, 音楽 | yoga-nidra-channel/tools/loop-seam | 利用可 |
+| audit-repair-loop | 監査FAILを本人提示前に機械で直し切る無人修復ループ。理由コード→修復手口の対応表、累積安全幅、未知コード・競合・悪化で停止、最良版保持、本人OK版SHA拒否、台本SHA証明、manual_edits／overrides宣言記録、差し戻し包 | 監査, 修復, ループ, 自動化, 動画, 音声, 宣言 | yoga-nidra-channel/tools/audit-repair-loop | 利用可 |
 
 ## 専用プロジェクト（部品は流用できる場合あり）
 
